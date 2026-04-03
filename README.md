@@ -2,7 +2,7 @@
 
 Welcome to my professional portfolio website! This project showcases my skills, projects, and educational background as a **Full Stack Developer** and **Java Programmer**.
 
-![Portfolio Preview](https://vikashsharmaportfolio1228.vercel.app/)
+ - [Live Link](https://vikashsharmaportfolio1228.vercel.app/)
 
  ## 🌟 Key Features
 
@@ -26,14 +26,14 @@ Welcome to my professional portfolio website! This project showcases my skills, 
 
 ## 📂 Project Structure
 
-
+```text
 src/
  ├── assets/          # Images and static files
  ├── components/      # Reusable UI components (Hero, Navbar, etc.)
  ├── App.jsx          # Main application wrapper
  ├── index.css        # Global styles and custom animations
  └── main.jsx         # Entry point
-
+```
 
 
 ### How To Deploy -

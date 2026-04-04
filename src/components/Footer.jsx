@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <footer className="bg-[#0a0a0a] pt-24 pb-10 border-t border-white/5 relative overflow-hidden">
+    <footer className="bg-[#111] pt-24 pb-10 border-t border-white/5 relative overflow-hidden">
       {/* Background Subtle Glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-150 h-50 bg-[#854CE6]/5 blur-[100px] rounded-full pointer-events-none"></div>
 

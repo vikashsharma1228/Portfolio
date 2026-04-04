@@ -20,7 +20,7 @@ const Skills = () => {
   const loopSkills = [...skills, ...skills, ...skills];
 
   return (
-    <section id="skills" className="py-32 bg-[#0a0505] overflow-hidden text-white relative">
+    <section id="skills" className="py-32 bg-[#111] overflow-hidden text-white relative">
       <div className="max-w-7xl mx-auto px-6 text-center mb-20 relative z-10">
         <h2 className="text-5xl font-black italic tracking-tighter">
           Technical <span className="text-[#854CE6]">Skills</span>

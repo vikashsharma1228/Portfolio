@@ -5,11 +5,11 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-100 bg-[#1a0f0f]/90 backdrop-blur-lg border-b border-white/5 py-3 px-4 md:px-16 flex justify-between items-center text-white">
+    <nav className="fixed top-0 left-0 w-full z-100 bg-[#111]/90 backdrop-blur-lg border-b border-white/5 py-3 px-4 md:px-16 flex justify-between items-center text-white">
       
       {/* Logo */}
       <div className="text-xl md:text-2xl font-black tracking-tighter cursor-pointer shrink-0">
-  <span className="bg-gradient-to-r from-pink-500 via-cyan-400 to-purple-500 bg-clip-text text-transparent animate-gradient-x transition-all duration-500">
+  <span className="bg-linear-to-r from-pink-500 via-cyan-400 to-purple-500 bg-clip-text text-transparent animate-gradient-x transition-all duration-500">
     VIKASH.SHARMA
   </span>
 </div>
